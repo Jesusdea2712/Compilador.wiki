@@ -11,6 +11,6 @@ JFlex es una herramienta para la generación de analizadores léxicos escritos e
 Es  un  parser-generador.    Es  un  analizador  sintáctico  que  construye  un  parser  para  gramáticas  tipo  LALR(1),  con  código  de  producción  y  asociación  de  fragmentos  de  código  JAVA.    Cuando  una  producción  en  particular  es  reconocida,  se  genera  un  archivo  fuente Java, parser.java que contiene una clase parser, con un método Symbol parser(). Esta libreria se utilizo para construir nuestro analizador sintactico y poder verificar que la sintaxis escrita en nuestro codigo es la correcta dependiendo de las reglas que hayamos anexado.
 
 ## RSyntaxTextArea
-
+![Imagen representativa del software](https://i.ibb.co/WkYX1Bc/picture-home.png)
 
 Esta libreria es un agregado para poder poner diferentes colores a las palabras del codigo y hacer mas agradable a la vista el editor, junto con algunas funcionalidades extra como acompletar llaves y corchetes entre otras.  

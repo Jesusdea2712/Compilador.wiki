@@ -12,4 +12,5 @@ Es  un  parser-generador.    Es  un  analizador  sintáctico  que  construye  un
 
 ## RSyntaxTextArea
 
+
 Esta libreria es un agregado para poder poner diferentes colores a las palabras del codigo y hacer mas agradable a la vista el editor, junto con algunas funcionalidades extra como acompletar llaves y corchetes entre otras.  
